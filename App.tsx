@@ -1,5 +1,6 @@
+
 import React, { useState, useEffect, useMemo } from 'react';
-import { Ship, Calendar, Wallet, Menu, X, Settings2, Save, Database, Target, Banknote, MapPin, Type } from 'lucide-react';
+import { Calendar, Wallet, Menu, X, Settings2, Save, Database, Target, Banknote, MapPin, Type } from 'lucide-react';
 import { CountdownTimer } from './components/CountdownTimer';
 import { GiftCardLedger } from './components/GiftCardLedger';
 import { DataManagement } from './components/DataManagement';
@@ -71,15 +72,7 @@ const App: React.FC = () => {
         md:relative md:translate-x-0 transition-all duration-300 ease-in-out
         w-full sm:w-72 md:w-64 lg:w-72 bg-slate-900 text-white p-6 flex flex-col shadow-2xl safe-pl safe-pt
       `}>
-        <div className="flex items-center justify-between mb-10 px-2 md:block">
-          <div className="flex items-center gap-3">
-            <div className="bg-blue-600 p-2.5 rounded-xl shadow-lg shadow-blue-900/20">
-              <Ship className="w-6 h-6 text-white" />
-            </div>
-            <div>
-              <p className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Family Voyage</p>
-            </div>
-          </div>
+        <div className="flex items-center justify-end mb-10 px-2 md:mb-6">
           <button 
             onClick={() => setIsMobileMenuOpen(false)}
             className="md:hidden p-3 bg-slate-800 rounded-xl"
@@ -120,12 +113,7 @@ const App: React.FC = () => {
       </nav>
 
       {/* Mobile-only Header */}
-      <div className="md:hidden bg-slate-900 text-white flex justify-between items-center sticky top-0 z-40 safe-pt shadow-xl">
-        <div className="flex items-center gap-3 px-6 py-4">
-          <div className="bg-blue-600 p-1.5 rounded-lg">
-            <Ship className="w-5 h-5 text-white" />
-          </div>
-        </div>
+      <div className="md:hidden bg-slate-900 text-white flex justify-end items-center sticky top-0 z-40 safe-pt shadow-xl">
         <button 
           onClick={() => setIsMobileMenuOpen(true)}
           className="p-5 px-6 active-scale h-full flex items-center"
